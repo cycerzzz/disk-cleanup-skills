@@ -1,0 +1,21 @@
+{
+  "name": "disk-cleanup-skills",
+  "interface": {
+    "displayName": "Disk Cleanup Skills"
+  },
+  "plugins": [
+    {
+      "name": "disk-cleanup-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cycerzzz/disk-cleanup-skills.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
