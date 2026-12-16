@@ -1,0 +1,22 @@
+{
+  "name": "disk-cleanup-skills",
+  "description": "Approval-gated disk cleanup skills for coding agents",
+  "owner": {
+    "name": "cycerzzz"
+  },
+  "plugins": [
+    {
+      "name": "disk-cleanup-skills",
+      "description": "Reclaim disk space safely with per-phase approval or a full-access report.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "cycerzzz"
+      },
+      "skills": [
+        "./skills/freeing-disk-space",
+        "./skills/freeing-disk-space-full-access"
+      ]
+    }
+  ]
+}

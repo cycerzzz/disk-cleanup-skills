@@ -1,0 +1,19 @@
+{
+  "name": "disk-cleanup-skills",
+  "description": "Approval-gated disk cleanup skills: per-phase previews or a full-access Markdown report before deletion.",
+  "version": "1.0.0",
+  "author": {
+    "name": "cycerzzz"
+  },
+  "homepage": "https://github.com/cycerzzz/disk-cleanup-skills",
+  "repository": "https://github.com/cycerzzz/disk-cleanup-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "agent-skills",
+    "disk-cleanup",
+    "storage",
+    "cache",
+    "safe-delete"
+  ]
+}
