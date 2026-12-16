@@ -1,0 +1,6 @@
+{
+  "name": "disk-cleanup-skills",
+  "description": "Two approval-gated Agent Skills for reclaiming disk space without deleting personal data.",
+  "version": "1.0.0",
+  "contextFileName": "GEMINI.md"
+}

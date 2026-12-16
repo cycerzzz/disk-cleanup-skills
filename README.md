@@ -21,6 +21,7 @@
 - [How it works](#how-it-works)
 - [Safety model](#safety-model)
 - [Install](#install)
+- [Other agent plugins](#other-agent-plugins)
 - [Usage](#usage)
 - [Repository layout](#repository-layout)
 - [License](#license)
@@ -114,6 +115,20 @@ Commit `.agents/skills/` and everyone on the repo gets the same skills.
 /plugin install disk-cleanup-skills@disk-cleanup-skills
 ```
 
+### Other agent plugins
+
+The repo ships plugin metadata for multiple coding agents. If your agent supports repo plugin install, use the command below; otherwise copy `skills/` into that agent's skills directory. Manual copy works for every agent.
+
+| Agent | Metadata | Install |
+|---|---|---|
+| Codex | `.codex-plugin/plugin.json` | Use the Codex plugin interface; or copy `skills/` |
+| Cursor | `.cursor-plugin/plugin.json` | Use the Cursor plugin flow; or copy `skills/` |
+| Antigravity | `.antigravity-plugin/plugin.json` | `agy plugin install https://github.com/cycerzzz/disk-cleanup-skills` |
+| Gemini CLI | `gemini-extension.json` + `GEMINI.md` | `gemini extensions install https://github.com/cycerzzz/disk-cleanup-skills` |
+| Devin CLI | `.devin-plugin/plugin.json` | `devin plugins install cycerzzz/disk-cleanup-skills` |
+| Kimi Code | `.kimi-plugin/plugin.json` | `/plugins install https://github.com/cycerzzz/disk-cleanup-skills` |
+| Cross-agent | `.agents/plugins/marketplace.json` | For plugin marketplace consumers |
+
 ## Usage
 
 **Read-only usage check**
@@ -149,16 +164,32 @@ Scans every phase without per-phase questions, writes the Markdown report, then 
 
 ```text
 .
+├── .agents/
+│   └── plugins/
+│       └── marketplace.json
+├── .antigravity-plugin/
+│   └── plugin.json
 ├── .claude-plugin/
 │   ├── marketplace.json
 │   └── plugin.json
+├── .codex-plugin/
+│   └── plugin.json
+├── .cursor-plugin/
+│   └── plugin.json
+├── .devin-plugin/
+│   └── plugin.json
+├── .kimi-plugin/
+│   └── plugin.json
 ├── assets/
-│   └── banner.svg
+│   ├── banner.svg
+│   └── icon.svg
 ├── skills/
 │   ├── freeing-disk-space/
 │   │   └── SKILL.md
 │   └── freeing-disk-space-full-access/
 │       └── SKILL.md
+├── GEMINI.md
+├── gemini-extension.json
 ├── LICENSE
 └── README.md
 ```
