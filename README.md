@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square"></a>
+  <a href="https://github.com/cycerzzz/disk-cleanup-skills/actions/workflows/validate.yml"><img alt="Validate" src="https://img.shields.io/github/actions/workflow/status/cycerzzz/disk-cleanup-skills/validate.yml?style=flat-square"></a>
   <a href="https://github.com/cycerzzz/disk-cleanup-skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/cycerzzz/disk-cleanup-skills?style=flat-square&logo=github"></a>
   <img alt="Skills" src="https://img.shields.io/badge/skills-2-3d8bfd?style=flat-square">
   <img alt="Platforms" src="https://img.shields.io/badge/platforms-Linux%20%C2%B7%20macOS%20%C2%B7%20Windows-58e0b0?style=flat-square">
@@ -23,7 +24,10 @@
 - [Install](#install)
 - [Other agent plugins](#other-agent-plugins)
 - [Usage](#usage)
+- [Demo](#demo)
 - [Repository layout](#repository-layout)
+- [Contributing](#contributing)
+- [Security](#security)
 - [License](#license)
 
 ## Why this exists
@@ -108,6 +112,20 @@ cp -r disk-cleanup-skills/skills/freeing-disk-space-full-access .agents/skills/
 
 Commit `.agents/skills/` and everyone on the repo gets the same skills.
 
+### Scripted install
+
+```bash
+bash install.sh
+bash install.sh --runtime claude
+bash install.sh --project
+```
+
+```powershell
+.\install.ps1
+.\install.ps1 -Runtime claude
+.\install.ps1 -Project
+```
+
 ### Claude Code plugin
 
 ```text
@@ -130,6 +148,8 @@ The repo ships plugin metadata for multiple coding agents. If your agent support
 | Cross-agent | `.agents/plugins/marketplace.json` | For plugin marketplace consumers |
 
 ## Usage
+
+Skills are prompt-triggered. There are no CLI flags.
 
 **Read-only usage check**
 
@@ -160,6 +180,23 @@ Scans every phase without per-phase questions, writes the Markdown report, then 
 - `only D1, D2`
 - `stop`
 
+## Demo
+
+Interactive mode previews one phase at a time:
+
+```text
+Do: clean package-manager + tool caches
+Delete: 3 caches, 412 MiB, root volume
+Keep: browser profiles, project files, installed apps
+Risk: low
+Undo: no
+Regenerable: yes
+```
+
+Then it asks with concrete choices such as Approve this phase, Skip, or Stop.
+
+Full-access mode scans every phase, writes a detailed report, then asks once. See the [sample report](examples/sample-report.md).
+
 ## Repository layout
 
 ```text
@@ -178,21 +215,46 @@ Scans every phase without per-phase questions, writes the Markdown report, then 
 │   └── plugin.json
 ├── .devin-plugin/
 │   └── plugin.json
+├── .github/
+│   └── workflows/
+│       └── validate.yml
 ├── .kimi-plugin/
 │   └── plugin.json
 ├── assets/
 │   ├── banner.svg
-│   └── icon.svg
+│   ├── icon.svg
+│   ├── social-preview.png
+│   └── social-preview.svg
+├── examples/
+│   └── sample-report.md
+├── scripts/
+│   └── validate.py
 ├── skills/
 │   ├── freeing-disk-space/
 │   │   └── SKILL.md
 │   └── freeing-disk-space-full-access/
 │       └── SKILL.md
+├── tests/
+│   └── scenarios.md
+├── CHANGELOG.md
+├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
 ├── GEMINI.md
 ├── gemini-extension.json
+├── install.ps1
+├── install.sh
 ├── LICENSE
-└── README.md
+├── README.md
+└── SECURITY.md
 ```
+
+## Contributing
+
+Issues and PRs welcome. Run `python3 scripts/validate.py` before opening a PR. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Security
+
+Skills run shell commands with your agent's permissions. Review each skill and pin to a commit you trust. See [SECURITY.md](SECURITY.md).
 
 ## License
 
