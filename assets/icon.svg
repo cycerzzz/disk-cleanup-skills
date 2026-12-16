@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Disk Cleanup Skills">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1120"/>
+      <stop offset="1" stop-color="#141b33"/>
+    </linearGradient>
+    <linearGradient id="disk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58e0b0"/>
+      <stop offset="1" stop-color="#3d8bfd"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d8bfd"/>
+      <stop offset="1" stop-color="#58e0b0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3d8bfd" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3d8bfd" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="440" cy="80" r="200" fill="url(#glow)"/>
+  <rect x="60" y="60" width="392" height="392" rx="94" fill="none" stroke="url(#stroke)" stroke-width="3" opacity="0.45"/>
+  <g transform="translate(136 128) scale(2.5)">
+    <ellipse cx="48" cy="18" rx="48" ry="15" fill="#16213a" stroke="#58e0b0" stroke-width="3"/>
+    <path d="M0 18 V80 C0 92 21 102 48 102 C75 102 96 92 96 80 V18" fill="#0f1a30" stroke="url(#disk)" stroke-width="3"/>
+    <ellipse cx="48" cy="18" rx="48" ry="15" fill="url(#disk)" opacity="0.22"/>
+    <path d="M0 45 C0 57 21 67 48 67 C75 67 96 57 96 45" fill="none" stroke="#3d8bfd" stroke-width="2" opacity="0.8"/>
+    <path d="M0 70 C0 82 21 92 48 92 C75 92 96 82 96 70" fill="none" stroke="#58e0b0" stroke-width="2" opacity="0.8"/>
+  </g>
+</svg>
