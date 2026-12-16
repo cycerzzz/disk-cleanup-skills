@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Disk Cleanup Skills">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080c16"/>
+      <stop offset="0.55" stop-color="#0e1424"/>
+      <stop offset="1" stop-color="#141b33"/>
+    </linearGradient>
+    <linearGradient id="disk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58e0b0"/>
+      <stop offset="1" stop-color="#3d8bfd"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d8bfd"/>
+      <stop offset="1" stop-color="#58e0b0"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#9ecbff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3d8bfd" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#3d8bfd" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1d2a44" stroke-width="1" opacity="0.32"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <circle cx="1100" cy="110" r="360" fill="url(#glow)"/>
+  <circle cx="110" cy="640" r="280" fill="#58e0b0" opacity="0.06"/>
+
+  <g transform="translate(110 230)">
+    <rect width="170" height="170" rx="38" fill="#0b1120" stroke="url(#stroke)" stroke-width="2"/>
+    <g transform="translate(31 25) scale(1.12)">
+      <ellipse cx="48" cy="18" rx="48" ry="15" fill="#16213a" stroke="#58e0b0" stroke-width="3"/>
+      <path d="M0 18 V80 C0 92 21 102 48 102 C75 102 96 92 96 80 V18" fill="#0f1a30" stroke="url(#disk)" stroke-width="3"/>
+      <ellipse cx="48" cy="18" rx="48" ry="15" fill="url(#disk)" opacity="0.22"/>
+      <path d="M0 45 C0 57 21 67 48 67 C75 67 96 57 96 45" fill="none" stroke="#3d8bfd" stroke-width="2" opacity="0.78"/>
+      <path d="M0 70 C0 82 21 92 48 92 C75 92 96 82 96 70" fill="none" stroke="#58e0b0" stroke-width="2" opacity="0.78"/>
+    </g>
+  </g>
+
+  <g transform="translate(1010 64)">
+    <rect width="180" height="40" rx="20" fill="#0a101d" stroke="#24405f"/>
+    <text x="90" y="27" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#8cc8ff" letter-spacing="1.4">AGENT SKILLS</text>
+  </g>
+
+  <text x="340" y="318" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="82" font-weight="800" fill="url(#title)" letter-spacing="-1.5">Disk Cleanup Skills</text>
+  <text x="344" y="376" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="29" fill="#93a4bd">Approval-gated space reclamation for coding agents.</text>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#9ee7b5">
+    <rect x="344" y="420" width="236" height="44" rx="22" fill="#0a121f" stroke="#24405f"/>
+    <text x="462" y="448" text-anchor="middle">PER-PHASE APPROVAL</text>
+    <rect x="596" y="420" width="236" height="44" rx="22" fill="#0a121f" stroke="#24405f"/>
+    <text x="714" y="448" text-anchor="middle">FULL-ACCESS REPORT</text>
+    <rect x="848" y="420" width="196" height="44" rx="22" fill="#0a121f" stroke="#24405f"/>
+    <text x="946" y="448" text-anchor="middle">CROSS-PLATFORM</text>
+  </g>
+
+  <text x="344" y="530" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="26" fill="#9ecbff">Preview first. Delete only what you approve.</text>
+</svg>
