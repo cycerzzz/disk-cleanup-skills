@@ -1,0 +1,43 @@
+{
+  "name": "disk-cleanup-skills",
+  "version": "1.0.0",
+  "description": "Approval-gated disk cleanup skills for coding agents: per-phase previews or a full-access Markdown report before deletion.",
+  "author": {
+    "name": "cycerzzz",
+    "url": "https://github.com/cycerzzz"
+  },
+  "homepage": "https://github.com/cycerzzz/disk-cleanup-skills",
+  "repository": "https://github.com/cycerzzz/disk-cleanup-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "disk-cleanup",
+    "disk-space",
+    "cache-cleanup",
+    "storage-cleanup",
+    "safe-delete",
+    "devops"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Disk Cleanup Skills",
+    "shortDescription": "Safe, approval-gated disk cleanup",
+    "longDescription": "Reclaim disk space without deleting personal data. Interactive per-phase approval or a full-access scan with a detailed Markdown report and one final gate.",
+    "developerName": "cycerzzz",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "What is using my disk space?",
+      "Use freeing-disk-space. Free 20 GB on my root volume."
+    ],
+    "websiteURL": "https://github.com/cycerzzz/disk-cleanup-skills",
+    "supportURL": "https://github.com/cycerzzz/disk-cleanup-skills/issues",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg",
+    "brandColor": "#3D8BFD"
+  }
+}
