@@ -47,12 +47,6 @@
     <text x="74" y="23" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#8cc8ff" letter-spacing="1.2">AGENT SKILLS</text>
   </g>
 
-  <text x="302" y="132" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="58" font-weight="800" fill="url(#title)" letter-spacing="-1">Disk Cleanup Skills</text>
-  <text x="305" y="176" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" fill="#93a4bd">Approval-gated space reclamation for coding agents.</text>
-
-  <g transform="translate(304 208)">
-    <rect width="560" height="44" rx="12" fill="#0a101d" stroke="#1d2a44"/>
-    <circle cx="22" cy="22" r="5" fill="#58e0b0"/>
-    <text x="40" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#9ee7b5">$ freeing-disk-space --safe</text>
-  </g>
+  <text x="302" y="150" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="58" font-weight="800" fill="url(#title)" letter-spacing="-1">Disk Cleanup Skills</text>
+  <text x="305" y="194" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" fill="#93a4bd">Approval-gated space reclamation for coding agents.</text>
 </svg>
